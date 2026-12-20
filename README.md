@@ -5,8 +5,8 @@ We built this 2025 Toyota Tacoma (non-JBL) hidden sound system using classic Leg
 ---
 
 ## Installer Spotlight
-- **Installer:** *[Add Shop / Installer Name Here]*
-- **Location:** *[Add City, State — e.g., Denver Metro / Centennial, CO]*
+- **Installer:** *JH*
+- **Location:** *Denver, CO*
 - **Contact / Website:** *[Add Link or Phone Number]*
 
 ---

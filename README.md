@@ -17,4 +17,5 @@ Siless sound deadening panels 36 sq ft. (4 doors)<br>
 Difficulties:<br>
 Lc7i - GTO switch failed and had to run remote turn ons to Amp?<br>
 Needed to use Carista app to turn off ANC and Engine sounds<br>
+Even with the amp fairly low fitment behind rear seat was tight (but this is a HUGE amp)<br>
 Took several days<br>

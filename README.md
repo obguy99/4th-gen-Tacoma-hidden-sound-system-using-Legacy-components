@@ -76,3 +76,6 @@ Non JBL stock 4th gen Tacoma stereo is actually quite nice at low volumes but no
 Addendum: • LC7i GTO failure  -  How GTO Works (DC Offset Detection). AudioControl's GTO (Great Turn-On) circuit is not a pure audio-wave sensor—it monitors the factory speaker wires for a steady DC offset voltage (typically around 6 volts) when the radio powers up.
 • Vehicle Compatibility Limits. Many modern factory Class-D head units and infotainment modules (including Toyota's newer non-JBL units) either output zero DC offset at rest or use low-voltage sleep/wake signals that the LC7i's GTO detector cannot read. As AudioControl notes, when a vehicle lacks this carrier signal, GTO simply will not trigger the unit at all.
 • Which Input Channels Are Connected. On the standard LC7i, the GTO sensing circuit only monitors the Main (Front) speaker-level inputs—if the front channels aren't carrying that DC offset (or if signals were routed into Channel 2/3 instead of Main), the unit stays powered off.
+
+
+[![Hits](https://hits.sh/github.com/obguy99/4th-gen-Tacoma-hidden-sound-system-using-Legacy-components/tree/main.svg?style=plastic)](https://hits.sh/github.com/obguy99/4th-gen-Tacoma-hidden-sound-system-using-Legacy-components/tree/main/)

@@ -1,6 +1,6 @@
 # 4th Gen Toyota Tacoma Hidden Sound System (Legacy Components)
 
-We built this 2025 Toyota Tacoma (non-JBL) hidden sound system using classic Legacy audiophile components for a warm, detailed, amplified sound—all without sacrificing cabin space. The core speakers and amplifier came from a lucky find: a luxury sports car mechanic selling pulled items and boxed returns.
+We built this 2025 Toyota Tacoma (non-JBL) hidden sound system using classic Legacy audiophile components for a sensational, detailed, amplified sound—all without sacrificing cabin space. The core speakers and amplifier are legacy finds: a luxury car mechanic selling pulled items and boxed returns.
 
 ---
 
@@ -12,14 +12,14 @@ We built this 2025 Toyota Tacoma (non-JBL) hidden sound system using classic Leg
 ---
 
 ## Equipment & Integration List
-- **Line Output Converter:** AudioControl LC7i with ACR1 remote bass control *(purchased new)*
+- **Line Output Converter:** AudioControl LC7i with ACR1 remote bass control 
 - **Amplifier:** Legacy Alpine MRV-F450 (5-channel)
 - **Front Speakers:** Legacy Diamond Audio D661s silk component speakers with Legacy crossovers
 - **Rear Speakers:** Legacy Diamond Audio D661i coaxial speakers
 - **Subwoofer:** Kicker Hideaway HS8 powered compact sub
 - **Factory Integration:** PAC LPHTY02 LocPro Advanced T-Harness
 - **Wiring:** 4 AWG Monster power wiring & 9-wire insulated speedwire runs
-- **Sound Treatment:** Siless sound deadening panels — 36 sq. ft. applied across all 4 doors
+- **Sound Treatment:**  sound deadening panels planned 
 
 ---
 

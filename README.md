@@ -1,6 +1,6 @@
 # 4th Gen Toyota Tacoma Hidden Sound System (Legacy Components)
 
-Non JBL stock 4th gen Tacoma stereo is actually quite nice at low volumes but noticeably anemic with any volume desired. One look at the factory speakers tells the story with the tiny magnets and paper cones. We built this **2025 Toyota Tacoma Double Cab (non-JBL, 14" screen)** hidden sound system using classic Legacy audiophile components for a sensational, detailed, amplified sound - WITHOUT without sacrificing cabin space or stock appearance. The core speakers and amplifier are legacy finds: a luxury car mechanic selling pulled items and boxed returns.
+Non JBL stock 4th gen Tacoma stereo is actually quite nice at low volumes but noticeably anemic with any volume desired. One look at the factory speakers tells the story with the tiny magnets and paper cones. We built this **2025 Toyota Tacoma Double Cab (non-JBL, 14" screen)** hidden sound system using classic Legacy audiophile components for a sensational, detailed, amplified sound - WITHOUT sacrificing cabin space or stock appearance. The core speakers and amplifier are legacy finds: a luxury car mechanic selling pulled items and boxed returns.
 
 ### What Makes This Build Special
 - **100% Stealth OEM Appearance:** Stepping into the cab, the interior looks completely factory—the only visible clue is the AudioControl ACR-1 bass knob tastefully flush-mounted to the left of the steering wheel next to the rear bed light switch.

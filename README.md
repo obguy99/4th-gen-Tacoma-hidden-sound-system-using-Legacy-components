@@ -3,7 +3,7 @@
 Non JBL stock 4th gen Tacoma stereo is actually quite nice at low volumes but noticeably anemic with any volume desired. One look at the factory speakers tells the story with the tiny magnets and paper cones. We built this **2025 Toyota Tacoma Double Cab (non-JBL, 14" screen)** hidden sound system using classic Legacy audiophile components for a sensational, detailed, amplified sound - WITHOUT sacrificing cabin space or stock appearance. The core speakers and amplifier are legacy finds: a luxury car mechanic selling pulled items and boxed returns.
 
 ### What Makes This Build Special
-- **100% Stealth OEM Appearance:** Stepping into the cab, the interior looks completely factory—the only visible clue is the AudioControl ACR-1 bass knob tastefully flush-mounted to the left of the steering wheel next to the rear bed light switch.
+- **99.5% Stealth OEM Appearance:** Stepping into the cab, the interior looks completely factory—the only visible clue is the AudioControl ACR-1 bass knob tastefully flush-mounted to the left of the steering wheel next to the rear bed light switch.
 - **Retained Under-Seat Storage:** Unlike bulky custom sub boxes that eat up the entire rear bench, the under-seat storage remains intact with the exception of the compact **Kicker Hideaway HS8**—which delivers way more energy and punch than expected. *(Note: We also test-fitted a **Kicker HS12** in this exact spot and confirmed it fits nicely, though it was outside the budget for now—a great drop-in upgrade path for later!)*
 - **Driver-Friendly Bass Control:** Having the dedicated ACR-1 bass knob within easy reach means anyone borrowing the truck can dial the bass up or down on the fly without digging into or messing up the head unit's EQ/tone settings.
 
@@ -30,7 +30,9 @@ Non JBL stock 4th gen Tacoma stereo is actually quite nice at low volumes but no
 
 ## Problems Encountered & Solutions
 
-- **AudioControl LC7i GTO Turn-On Failure:** The LC7i's signal-sensing GTO (Great Turn-On) circuit failed to trigger reliably, requiring a dedicated switched remote turn-on wire run directly to the amplifier.
+- **AudioControl LC7i GTO Turn-On Failure:** The LC7i's signal-sensing GTO (Great Turn-On) circuit failed to trigger reliably, requiring a dedicated switched remote turn-on wire run directly to the amplifier. This likely happened due to routing factory fronts into Lc7i channel 2 and routing factory rears into lc7i channel 1. This was done to ensure that the lc7i channel 3 outs(subwoofer signal) (which are derived from channel 2) would receive the complete audio spectrum from Toyota's unthrottle controlled fronts. (As opposed to the rears) [see below addendum for further explanation]
+
+
 - **Factory ANC & Engine Sound Drone:** Like most 4th Gen Tacomas, adding an amplifier and subwoofer is noted by other teams to cause low-frequency cabin drone from the factory Active Noise Control (ANC) and Engine Sound Enhancement (ESE). We used the **Carista OBD2 app** to disable both features cleanly via software. (Did NOT yet test whether this is necessary or not)
 - **Tight Behind-Seat Amplifier Clearance:** Even mounted low on the rear cab wall, fitment behind the rear seats was very tight due to the large footprint of the classic Alpine MRV-F450 chassis.
 - **Loud Navigation & CarPlay Beeps (Gain Staging):** Because Toyota's non-JBL head unit outputs navigation prompts and CarPlay UI clicks at a fixed voltage, high initial gains made system chimes startlingly loud. Lowering the head unit's built-in system voice/beep volume and balancing the LC7i output levels against the Alpine's input gains resolved the issue while keeping music clean and loud.
@@ -69,3 +71,8 @@ Non JBL stock 4th gen Tacoma stereo is actually quite nice at low volumes but no
 | Under-Seat Sub & Retained Storage | OEM Interior + Flush ACR-1 Bass Knob |
 | :---: | :---: |
 | ![Kicker Hideaway HS8 under rear seat](IMG_0498.jpg)<br>**9. Under-Seat Subwoofer:** Under-seat storage remains intact aside from the **Kicker HS8** (delivers impressive punch; **Kicker HS12** also confirmed to fit here). | ![Stock interior with ACR-1 bass knob](PXL_20261221_162222156.jpg)<br>**10. Completely Stock Appearance:** Factory interior look preserved—only the **ACR-1 bass knob** is visible next to the bed light switch for easy adjustment without touching head unit EQ settings. |
+
+
+Addendum: • LC7i GTO failure  -  How GTO Works (DC Offset Detection). AudioControl's GTO (Great Turn-On) circuit is not a pure audio-wave sensor—it monitors the factory speaker wires for a steady DC offset voltage (typically around 6 volts) when the radio powers up.
+• Vehicle Compatibility Limits. Many modern factory Class-D head units and infotainment modules (including Toyota's newer non-JBL units) either output zero DC offset at rest or use low-voltage sleep/wake signals that the LC7i's GTO detector cannot read. As AudioControl notes, when a vehicle lacks this carrier signal, GTO simply will not trigger the unit at all.
+• Which Input Channels Are Connected. On the standard LC7i, the GTO sensing circuit only monitors the Main (Front) speaker-level inputs—if the front channels aren't carrying that DC offset (or if signals were routed into Channel 2/3 instead of Main), the unit stays powered off.

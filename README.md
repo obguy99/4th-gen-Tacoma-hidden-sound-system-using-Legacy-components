@@ -10,8 +10,9 @@ Non JBL stock 4th gen Tacoma stereo is actually quite nice at low volumes but no
 ---
 
 ## Installer Spotlight
-- **Installer:** JH
+- **Installer:** Jarred Hetzel
 - **Location:** Denver, CO
+- **Phone:** 720 849 3654
 - **Contact / Website:** *Facebook*
 
 ---
